@@ -1,122 +1,131 @@
-# House Price Prediction Using Machine Learning
+Here is your updated **GitHub README.md**, based on all four files you uploaded: `app.py`, `index.html`, `House_price_prediction.pkl`, and `requirements.txt`.
 
-## 1. Project Overview
+I've written it in a simple, professional, step-by-step manual format so anyone can understand and run your project.
 
-The **House Price Prediction** project is a Machine Learning-based web application developed using Python and Flask. It predicts the estimated price of a house based on user-provided details such as bedrooms, bathrooms, living area, lot size, floors, condition, location, and year of construction.
+# 🏠 House Price Prediction Using Machine Learning
 
-The application provides a simple web interface where users can enter house details and get the predicted house price.
+## 1. Project Description
 
-## 2. Project Files Description
+House Price Prediction is a Machine Learning-based web application developed using Python and Flask. This application predicts the estimated price of a house based on different property features such as bedrooms, bathrooms, living area, lot size, floors, house condition, location, and construction year.
 
-The project contains the following files:
+The application provides a user-friendly web interface where users can enter house details and receive an estimated house price in US Dollars ($).
 
-| File Name | Description |
-|---|---|
-| `app.py` | Main Python application. Handles user input, loads the trained ML model, processes the data, and predicts house prices. |
-| `index.html` | Frontend webpage that allows users to enter house details and view the predicted price. |
-| `House_price_prediction.pkl` | Pre-trained Machine Learning model used to predict house prices. |
-| `requirements.txt` | Contains the Python libraries and dependencies required to run the project. |
+## 2. Project Objectives
+
+- To predict house prices using Machine Learning.
+- To develop a simple and user-friendly web application.
+- To collect house details through an HTML form.
+- To integrate a trained Machine Learning model with Flask.
+- To display the predicted house price based on user inputs.
 
 ## 3. Technologies Used
 
-- Python
-- Flask
-- Machine Learning
-- Pandas
-- Scikit-learn
-- HTML
-- CSS
-- Pickle
+- **Programming Language:** Python
+- **Frontend:** HTML, CSS
+- **Backend:** Flask
+- **Machine Learning:** Scikit-learn
+- **Data Processing:** Pandas, NumPy
+- **Model Storage:** Pickle
+- **Deployment:** Gunicorn and Render
 
-## 4. Features
+## 4. Project Files Description
 
-- User-friendly web interface.
-- Predicts house prices based on 14 input features.
-- Supports multiple city selections.
-- Displays the predicted house price in USD.
-- Includes input validation through HTML form fields.
-- Uses a pre-trained Machine Learning model.
+The project contains the following files:
+
+| File Name                    | Description                                                                                              |
+| ---------------------------- | -------------------------------------------------------------------------------------------------------- |
+| `app.py`                     | Main Python file that handles the Flask application, user inputs, data processing, and price prediction. |
+| `index.html`                 | Frontend webpage used to enter house details and display prediction results.                             |
+| `House_price_prediction.pkl` | Pre-trained Machine Learning model used to predict house prices.                                         |
+| `requirements.txt`           | Contains the required Python libraries and their versions.                                               |
 
 ## 5. Input Features
 
-The application collects the following 14 features:
+The application takes the following 14 input features:
 
-1. Bedrooms – Number of bedrooms in the house.
-2. Bathrooms – Number of bathrooms.
-3. Sqft Living – Total living area in square feet.
-4. Sqft Lot – Total land area in square feet.
-5. Floors – Number of floors in the house.
-6. Waterfront – Indicates whether the house has a waterfront view (Yes/No).
-7. View – View rating from 0 to 4.
-8. Condition – House condition rating from 1 to 5.
-9. Sqft Above – Area above ground level.
-10. Sqft Basement – Basement area in square feet.
-11. Year Built – Year in which the house was constructed.
-12. Year Renovated – Year in which the house was renovated.
-13. City – Location of the house.
-14. Country – Country information (USA).
+1. **Bedrooms:** Number of bedrooms in the house.
+2. **Bathrooms:** Number of bathrooms.
+3. **Sqft Living:** Total living area in square feet.
+4. **Sqft Lot:** Total land area in square feet.
+5. **Floors:** Number of floors in the house.
+6. **Waterfront:** Indicates whether the property has a waterfront.
+7. **View:** View rating between 0 and 4.
+8. **Condition:** House condition rating between 1 and 5.
+9. **Sqft Above:** Area above ground level.
+10. **Sqft Basement:** Basement area in square feet.
+11. **Year Built:** Year the house was constructed.
+12. **Year Renovated:** Year the house was renovated.
+13. **City:** Location of the house.
+14. **Country:** Country information (USA).
 
-## 6. Installation and Setup (Step-by-Step Manual)
+## 6. Working Process
 
-### Step 1: Clone the GitHub Repository
+1. The user opens the House Price Prediction web application.
+2. The user enters the required house details.
+3. The HTML form sends the information to the Flask backend.
+4. Flask receives the input values through the `/predict` route.
+5. The input values are converted into numerical formats.
+6. City names are converted into numerical values using city mapping.
+7. Pandas creates a DataFrame containing the 14 input features.
+8. The pre-trained Machine Learning model processes the input data.
+9. The model predicts the estimated house price.
+10. The predicted price is displayed on the webpage.
 
-Open your terminal or command prompt and execute:
+## 7. Installation and Setup (Step-by-Step Manual)
 
-```bash
+### Step 1: Install Python
+
+Download and install Python from the official website:
+
+[https://www.python.org/downloads/](https://www.python.org/downloads/)
+
+### Step 2: Clone the GitHub Repository
+
+Open Command Prompt or Terminal and execute:
+
+```
 git clone <your-github-repository-url>
 ```
 
-### Step 2: Open the Project Folder
+### Step 3: Open the Project Folder
 
-```bash
-cd <project-folder-name>
+```
+cd House-Price-Prediction
 ```
 
-### Step 3: Create a Virtual Environment (Optional)
+### Step 4: Create a Virtual Environment (Optional)
 
-```bash
+```
 python -m venv venv
 ```
 
-Activate the virtual environment:
+Activate the environment.
 
 **Windows:**
-```bash
+
+```
 venv\Scripts\activate
 ```
 
 **Linux/Mac:**
-```bash
+
+```
 source venv/bin/activate
 ```
 
-### Step 4: Install Required Libraries
+### Step 5: Install Required Libraries
 
-Install all dependencies using the requirements file:
+Install the dependencies using the requirements file:
 
-```bash
+```
 pip install -r requirements.txt
 ```
 
-### Step 5: Check Project Files
+### Step 6: Check the Project Folder Structure
 
-Make sure the following files are available:
+Make sure all files are placed correctly.
 
-```text
-House-Price-Prediction/
-│
-├── app.py
-├── index.html
-├── House_price_prediction.pkl
-├── requirements.txt
-└── README.md
 ```
-
-**Note:** The `index.html` file must be placed inside a folder named `templates` because Flask uses `render_template()` to load HTML templates.
-
-The recommended folder structure is:
-
-```text
 House-Price-Prediction/
 │
 ├── app.py
@@ -129,71 +138,107 @@ House-Price-Prediction/
 └── README.md
 ```
 
-### Step 6: Run the Application
+**Important:** The `index.html` file must be placed inside the `templates` folder because Flask uses `render_template()` to load the webpage.
+
+The model file must be present in the project root directory with the exact filename `House_price_prediction.pkl`.
+
+### Step 7: Run the Application
 
 Execute the following command:
 
-```bash
+```
 python app.py
 ```
 
-### Step 7: Open the Application in Browser
+### Step 8: Open the Application
 
-After running the application, open your browser and visit:
+Open your web browser and visit:
 
-```text
+```
 http://127.0.0.1:5000/
 ```
 
 The House Price Prediction homepage will appear.
 
-## 7. How to Use the Application
+## 8. How to Use the Application
 
-1. Open the application in your web browser.
-2. Enter the number of bedrooms and bathrooms.
-3. Enter the living area and lot size.
-4. Enter the number of floors.
-5. Select whether the house has a waterfront.
-6. Enter the view rating and house condition.
-7. Enter the above-ground and basement areas.
-8. Enter the construction and renovation years.
-9. Select the city from the dropdown list.
-10. Click the **Predict House Price** button.
-11. The application displays the estimated house price in USD.
+1. Open the application in your browser.
+2. Enter the number of bedrooms.
+3. Enter the number of bathrooms.
+4. Enter the living area and lot size.
+5. Enter the number of floors.
+6. Select the waterfront option.
+7. Enter the view rating and house condition.
+8. Enter the above-ground and basement areas.
+9. Enter the construction year and renovation year.
+10. Select the city from the dropdown list.
+11. Click the **Predict House Price** button.
+12. View the predicted house price displayed on the screen.
 
-## 8. Working Process
+## 9. Output
 
-The application follows these steps:
+The application displays the predicted house price based on the entered property details.
 
-1. The user enters house details through the HTML form.
-2. Flask receives the submitted information through the `/predict` route.
-3. The input values are converted into the required numerical format.
-4. The selected city is converted into its corresponding numerical value using city mapping.
-5. Country information is encoded as `0`.
-6. Pandas creates a DataFrame containing the 14 input features.
-7. The pre-trained Machine Learning model loads the input data and predicts the house price.
-8. The predicted price is displayed on the webpage.
+The result is displayed in US Dollars ($).
 
-## 9. Application Output
+## 10. Deployment
 
-After submitting the house details, the application displays:
+The application can be deployed using Render.
 
-**Predicted House Price**
+Deployment steps:
 
-The predicted value is displayed in US Dollars ($).
+1. Upload the project files to GitHub.
+2. Make sure the model file is included in the repository.
+3. Open [https://render.com/](https://render.com/).
+4. Create a new Web Service.
+5. Connect your GitHub repository.
+6. Select Python as the runtime.
+7. Enter the following build command:
 
-## 10. Important Notes
+```
+pip install -r requirements.txt
+```
 
-- Python must be installed on your system.
-- All required dependencies must be installed before running the application.
-- The trained model file must be available in the project directory.
-- The HTML file must be placed inside the `templates` folder.
-- The city names and their numerical mappings must match the trained model's expected input.
-- The application currently uses the USA as the country.
-- The Flask application runs in debug mode in the provided code.
+8. Enter the following start command:
 
-## 11. Conclusion
+```
+gunicorn app:app
+```
 
-The House Price Prediction project demonstrates how Machine Learning can be integrated with a Flask web application to estimate house prices. It provides an easy-to-use interface for entering property details and obtaining price predictions using a pre-trained Machine Learning model.
+9. Click Deploy.
+10. Open the generated application URL to access the project.
+
+## 11. Requirements
+
+The project uses the following main Python libraries:
+
+- Flask
+- Pandas
+- NumPy
+- Scikit-learn
+- Gunicorn
+
+All required library versions are specified in `requirements.txt`.
+
+## 12. Conclusion
+
+The House Price Prediction project demonstrates the practical application of Machine Learning in real estate price estimation. By integrating a pre-trained Machine Learning model with Flask, the application provides a simple interface for users to enter property details and obtain estimated house prices.
+
+This project helps demonstrate how Python, Machine Learning, and web development technologies can be combined to build a real-world prediction application.
 
 ---
+
+**Project Name:** House Price Prediction Using Machine Learning
+
+**Application:** Flask Web Application
+
+**Prediction Output:** House Price in US Dollars ($)
+
+## **Important before uploading to GitHub**
+
+- Rename `House_price_prediction(2).pkl` to `House_price_prediction.pkl`.
+- Put `index.html` inside the `templates` folder.
+- Keep `app.py` and `requirements.txt` in the root directory.
+- Keep the model version compatible with the Scikit-learn version specified in `requirements.txt`.
+
+**You can copy the README above directly into your GitHub repository's&#x20;**`README.md`**&#x20;file.**
